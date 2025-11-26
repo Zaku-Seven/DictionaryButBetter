@@ -1,0 +1,29 @@
+{
+  "react": {
+    "word": "React",
+    "definition": "A JavaScript library for building user interfaces, maintained by Facebook.",
+    "type": "noun",
+    "phonetic": "/riˈækt/",
+    "example": "\"She built the entire frontend using React.\"",
+    "synonyms": [],
+    "antonyms": []
+  },
+  "dictionary": {
+    "word": "Dictionary",
+    "definition": "A book or electronic resource that lists the words of a language in alphabetical order and gives their meaning.",
+    "type": "noun",
+    "phonetic": "/ˈdɪkʃəˌnɛri/",
+    "example": "\"He looked up the word in the dictionary.\"",
+    "synonyms": ["lexicon", "wordbook", "glossary"],
+    "antonyms": []
+  },
+  "thanksgiving": {
+    "word": "Thanksgiving",
+    "definition": "An annual national holiday in the United States and Canada celebrating the harvest and other blessings of the past year.",
+    "type": "noun",
+    "phonetic": "/ˌθæŋksˈɡɪvɪŋ/",
+    "example": "\"The family gathered for Thanksgiving dinner.\"",
+    "synonyms": [],
+    "antonyms": []
+  }
+}
